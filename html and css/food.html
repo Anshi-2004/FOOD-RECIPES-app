@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD RECIPES</title>
+    <link rel="stylesheet" href="food.css">
+</head>
+<body>  
+    <header>
+        <h1>JUST ADD MAGIC</h1>
+        <div class="top-left-corner">
+            <a href="food.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path d="M11 18l-6-6 6-6v4h6v4h-6v4z" fill="black"/>
+                </svg>
+        </a>
+      </div>
+    </header>
+     <div id="search">
+        <form class="search-box" onsubmit="searchItem(event)">
+            <input type="search" placeholder="Find your food" id="query" class="search-input" required>
+            <button type="submit" class="search-button">Search</button>
+        </form>
+        <div id="result"></div>
+    </div>
+   <div id="book">
+    <section id="item1">
+        <h3>WHITE SAUCE PASTA</h3>
+        <br>
+        <a href="white sauce pasta.html" >  <img src="white sauce pasta.jpg" alt="white sauce paste" width="220" height= "147.26"></a>
+    </section>
+    <section id="item2">
+        <h3>MOMO</h3>
+        <br>
+        <a href="momo.html" > <img src="momo.jpg" alt="momo" width="220" height= "147.26"></a>
+    </section>
+    <section id="item3">
+        <h3>FRIED RICE</h3>
+        <br>
+        <a href="fried rice.html" > <img src="fried rice .jpg" alt="fried rice" width="220" height= "147.26"></a>
+    </section>
+    <section id="item4">
+        <h3>CHEESE BALLS</h3>
+        <br>
+        <a href="cheese balls.html" > <img src="cheese.jpg" alt="cheese balls" width="220" height= "147.26"></a>
+    </section>
+    <section id="item5">
+        <h3>COLD COFFEE</h3>
+        <br>
+        <a href="cold coffee.html" > <img src="cold coffee.jpg" alt="cold coffee" width="220" height= "147.26"></a>
+    </section>
+    <section id="item6">
+        <h3>ALOO PARATHA</h3>
+        <br>
+        <a href="aloo paratha.html" > <img src="aloo paratha.jpg" alt="aloo paratha" width="220" height= "147.26"></a>
+    </section>
+    <section id="item7">
+        <h3>PIZZA</h3>
+        <br>
+        <a href="pizza.html" > <img src="pizza.jpg" alt="pizza" width="220" height= "147.26"></a>
+    </section>
+    <section id="item8">
+        <h3>SANDWITCH</h3>
+        <br>
+        <a href="sandwitch.html" > <img src="sandwitch.jpg" alt="sandwitch" width="220" height= "147.26"></a>
+    </section>
+    <section id="item9">
+        <h3>INDIAN PASTA</h3>
+        <br>
+        <a href="pasta.html" > <img src="pasta.jpg" alt="pasta" width="220" height= "147.26"></a>
+    </section>
+    <section id="item10">
+        <h3>TACOS</h3>
+        <br>
+        <a href="Tacos.html" > <img src="Tacos.jpg" alt="Tacos" width="220" height= "147.26"></a>
+    </section>
+    <section id="item11">
+        <h3>DUMPLINGS</h3>
+        <br>
+        <a href="Dumplings.html" > <img src="Dumplings.jpg" alt="Dumplings" width="220" height= "147.26"></a>
+    </section>
+    <section id="item12">
+        <h3>Hakka noodles</h3>
+        <br>
+        <a href="Hakka noodles.html" > <img src="Hakka noodles.jpg" alt="Hakka noodles" width="220" height= "147.26"></a>
+    </section>
+    <section id="item13">
+        <h3>Shawarma</h3>
+        <br>
+        <a href="Shawarma.html" > <img src="Shawarma.jpg" alt="Shawarma" width="220" height= "147.26"></a>
+    </section>
+    <section id="item14">
+        <h3>Lasagna</h3>
+        <br>
+        <a href="Lasagna.html" > <img src="Lasagna.jpg" alt="Lasagna" width="220" height= "147.26"></a>
+    </section>
+    <section id="item15">
+        <h3> Sushi</h3>
+        <br>
+        <a href=" Sushi.html" > <img src=" Sushi.jpg" alt=" Sushi" width="220" height= "147.26"></a>
+    </section>
+    <section id="item26">
+        <h3>Hyderabadi Haleem</h3>
+        <br>
+        <a href="Hyderabadi Haleem.html" > <img src="Hyderabadi Haleem.jpg" alt="Hyderabadi Haleem" width="220" height= "147.26"></a>
+    </section>
+    <section id="item17">
+        <h3>Chicken tikka</h3>
+        <br>
+        <a href="Chicken tikka.html" > <img src="Chicken tikka.jpg" alt="Chicken tikka" width="220" height= "147.26"></a>
+    </section>
+    <section id="item18">
+        <h3>Biryani</h3>
+        <br>
+        <a href="Biryani.html" > <img src="Biryani.jpg" alt="Biryani" width="220" height= "147.26"></a>
+    </section>
+    <section id="item19">
+        <h3>Bhindi sabzi</h3>
+        <br>
+        <a href="Bhindi sabzi.html" > <img src="Bhindi sabzi.jpg" alt="Bhindi sabzi" width="220" height= "147.26"></a>
+    </section>
+    <section id="item20">
+        <h3>Spring roll</h3>
+        <br>
+        <a href="Spring roll.html" > <img src="Spring roll.jpg" alt="Spring roll" width="220" height= "147.26"></a>
+    </section>
+   </div>
+   <footer>
+    <p>&copy; @anshika BON APPETITE  </p>
+</footer>
+<script>
+    function searchItem(event) {
+        event.preventDefault(); // Prevent form submission
+
+        const query = document.getElementById('query').value.toLowerCase();
+        const sections = document.querySelectorAll('#book section');
+        let found = false;
+
+        // Clear previous results
+        document.getElementById('result').textContent = '';
+
+        sections.forEach(section => {
+            const itemName = section.querySelector('h3').textContent.toLowerCase();
+
+            if (itemName.includes(query)) {
+                found = true;
+                section.style.display = 'block'; // Show the matching section
+            } else {
+                section.style.display = 'none'; // Hide non-matching sections
+            }
+        });
+
+        if (!found) {
+            document.getElementById('result').textContent = "Sorry, but we don't have the recipe for it currently.";
+        } else {
+            document.getElementById('result').textContent = ""; // Clear result message if found
+        }
+    }
+</script>
+</body>
+</html>
